@@ -428,3 +428,10 @@ footer p { max-width: 44rem; }
 .bridge { margin: var(--s16) 0 0; font-family: var(--font-display); font-weight: 700; font-size: clamp(1.6rem, 1.3rem + 1vw, 2.2rem); line-height: 1.15; max-width: 34ch; padding-left: var(--s4); border-left: 4px solid var(--primary); }
 .night .bridge { border-left-color: var(--ice); }
 @media print { .start, .bridge { display: none; } .todo label { border: 1px solid #999; } }
+
+/* nav: scam help as a plain link, red text only */
+.bar nav a.help { background: transparent; color: var(--danger); }
+.bar nav a.help:hover { background: var(--surface); }
+.scripture { margin: var(--s6) 0 0; padding: var(--s3) 0 var(--s3) var(--s6); border-left: 4px solid var(--primary); font-family: var(--font-display); font-size: clamp(1.4rem, 1.2rem + 0.8vw, 1.8rem); line-height: 1.25; }
+.scripture cite { display: block; margin-top: 6px; font-family: var(--font-body); font-style: normal; font-weight: 700; font-size: 1rem; color: #5a4a3d; }
+.hero h1 { font-size: clamp(2.8rem, 1.9rem + 4vw, 5.2rem); max-width: 18ch; }
